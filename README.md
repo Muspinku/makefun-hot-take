@@ -1,8 +1,8 @@
 # Hot Take — make.fun entry
 
-[![Bounty: Hot Take](https://img.shields.io/badge/make.fun-Hot_Take-blue)](https://make.fun/competitions/u-pucuys-hot-take-adf310bb)
-[![Prize: $2](https://img.shields.io/badge/prize-%242-green)](https://make.fun/competitions/u-pucuys-hot-take-adf310bb)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · u-pucuys-hot-take-adf310bb](https://make.fun/badge/u-pucuys-hot-take-adf310bb.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
+[![rank](https://make.fun/badge/u-pucuys-hot-take-adf310bb/Muspinku/makefun-hot-take/rank.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
+[![reward](https://make.fun/badge/u-pucuys-hot-take-adf310bb/Muspinku/makefun-hot-take/reward.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
 
 Entry for the make.fun **Hot Take** bounty
 (`u-pucuys-hot-take-adf310bb`, $2, blind pairwise judge): one line, 1–199
